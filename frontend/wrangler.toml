@@ -1,0 +1,12 @@
+name = "bento-ordering-system"
+compatibility_date = "2024-12-01"
+pages_build_output_dir = "dist"
+
+
+[env.production]
+vars = { ENVIRONMENT = "production" }
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "bento-db"
+database_id = "86d75a84-f6ef-4ad3-b121-38b7e79022d4"
